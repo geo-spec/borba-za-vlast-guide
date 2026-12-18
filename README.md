@@ -15,6 +15,7 @@
 | [docs/comparison.md](docs/comparison.md) | Подробное сравнение с Catan: правила, компоненты, отзывы, вывод |
 | [docs/videos.md](docs/videos.md) | Видео: обзор от издателя и лучшие русские ролики по Catan |
 | [docs/cards/](docs/cards/README.md) | Фото карт и памяток из коробки с описанием |
+| [docs/games/](docs/games/2026-12-18/README.md) | Записи партий для продолжения в другом чате |
 | [docs/sources.md](docs/sources.md) | Источники |
 | [site/index.html](site/index.html) | Та же сравнительная страница в HTML (открыть в браузере) |
 
