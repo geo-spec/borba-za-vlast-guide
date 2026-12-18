@@ -14,6 +14,7 @@
 | [docs/errata.md](docs/errata.md) | 25 ошибок и нестыковок в правилах коробки и как играть на самом деле |
 | [docs/comparison.md](docs/comparison.md) | Подробное сравнение с Catan: правила, компоненты, отзывы, вывод |
 | [docs/videos.md](docs/videos.md) | Видео: обзор от издателя и лучшие русские ролики по Catan |
+| [docs/cards/](docs/cards/README.md) | Фото карт и памяток из коробки с описанием |
 | [docs/sources.md](docs/sources.md) | Источники |
 | [site/index.html](site/index.html) | Та же сравнительная страница в HTML (открыть в браузере) |
 
